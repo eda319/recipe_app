@@ -2,7 +2,7 @@
 
 module.exports = {
   index: (req, res) => {
-    res.render("index");
+    res.render("HOME ROUTE WORKS");
   },
   contact: (req, res) => {
     res.render("contact");
