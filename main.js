@@ -21,7 +21,7 @@ const express = require("express"),
 mongoose.Promise = global.Promise;
 
 mongoose.connect(
-  process.env.MONGODB_URI || "mongodb://localhost:27017/recipe_db",
+  process.env.MONGO_URI || "mongodb://localhost:27017/recipe_db",
   { useNewUrlParser: true, useFindAndModify: false }
 );
 
